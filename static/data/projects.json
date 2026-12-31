@@ -1,6 +1,18 @@
 {
   "projects": [
     {
+      "title": "Split for your sibling",
+      "description": "A daily splitting game: cut it 50/50, score points, and challenge your sibling",
+      "target": "/split4yoursibling",
+      "thumbnail": "/static/img/thumbnails/splitforyoursibling.png",
+      "whiteText": false,
+      "color": "#d99545",
+      "tags": [
+        "Claude",
+        "Game"
+      ]
+    },
+    {
       "title": "noTHING game",
       "description": "A game made for a game jam on the theme: “Start with nothing”",
       "target": "https://dorian-grdn.itch.io/nothing-game",
